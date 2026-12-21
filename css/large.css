@@ -3,7 +3,7 @@
 
 /* Police appliquée à tous les titres du site */
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Rubik Storm', sans-serif;
+    font-family: 'Finlandica Headline', sans-serif;
 }
 
 /* Classe générale pour limiter la largeur d’un contenu et le centrer */
@@ -39,6 +39,23 @@ header.entete figure.logo img {
     margin: 0 auto;
 }
 
+section.apropos {
+    background-color: #f2e2cf;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section.apropos p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #4d4338;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+
+
 /* Met les liens du menu sur une ligne */
 header.entete nav.navigation ul {
     display: flex;
@@ -54,16 +71,19 @@ header.entete nav.navigation a {
     color: white;
     text-decoration: none;
     text-transform: uppercase;
-    font-size: 0.75rem;
+    font-size: 1rem;
     font-weight: bold  
+
+}
+
+header.entete nav.navigation a:hover {
+    color: #52d8c4;
 }
 
 /* Style spécial du bouton Réserver */
 header.entete nav.navigation a.bouton {
     background-color: #c96f3a;
     padding: 10px 15px;
-
-
 
     animation: apparitionBouton 1s ease;
 }
